@@ -5,8 +5,14 @@
       "output_file": "C:\\Users\\konga\\Documents\\Code\\nkemnorthstar-data-cleaning\\output\\trx-10k_cleaned.csv",
       "statistics": {
         "rows_processed": 10000,
+        "card_type_values_standardized": 9483,
+        "city_values_standardized": 9157,
         "rows_written": 10000,
-        "values_normalized": 619
+        "status_values_standardized": 4897,
+        "values_trimmed_or_missing_normalized": 619,
+        "negative_amount_values": 1204,
+        "missing_card_type": 311,
+        "missing_city": 116
       }
     },
     {
@@ -14,8 +20,18 @@
       "output_file": "C:\\Users\\konga\\Documents\\Code\\nkemnorthstar-data-cleaning\\output\\trx-99_cleaned.csv",
       "statistics": {
         "rows_processed": 99,
+        "card_type_values_standardized": 94,
+        "city_values_standardized": 91,
+        "negative_amount_values": 12,
         "rows_written": 99,
-        "values_normalized": 2
+        "missing_time": 7,
+        "invalid_dates": 19,
+        "status_values_standardized": 49,
+        "values_trimmed_or_missing_normalized": 2,
+        "missing_card_type": 3,
+        "invalid_numeric_amount": 1,
+        "missing_city": 1,
+        "missing_amount": 2
       }
     },
     {
@@ -23,7 +39,9 @@
       "output_file": "C:\\Users\\konga\\Documents\\Code\\nkemnorthstar-data-cleaning\\output\\trx-extra-10k_cleaned.csv",
       "statistics": {
         "rows_processed": 10000,
-        "rows_written": 10000
+        "city_values_standardized": 10000,
+        "rows_written": 10000,
+        "card_type_values_standardized": 968
       }
     },
     {
@@ -31,7 +49,12 @@
       "output_file": "C:\\Users\\konga\\Documents\\Code\\nkemnorthstar-data-cleaning\\output\\trx_cleaned.csv",
       "statistics": {
         "rows_processed": 4,
-        "rows_written": 4
+        "card_type_values_standardized": 4,
+        "city_values_standardized": 4,
+        "rows_written": 4,
+        "status_values_standardized": 1,
+        "missing_time": 1,
+        "negative_amount_values": 1
       }
     }
   ]
